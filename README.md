@@ -46,8 +46,8 @@ Here are some of my featured projects:
 
 | Project | Description | Technologies |
 |---|---|---|
-| **MoneyBall LaLiga** | Football analytics application focused on LaLiga, featuring interactive dashboards, data visualizations, AI-powered insights and machine learning analysis. | React Native, JavaScript and Python. |
-| **MoneyBall LaLiga ETL** | Python-based ETL for extracting, transforming and processing LaLiga football data, integrating machine learning algorithms to generate analytical insights and support predictive models. | Python (panda, scikit-learn) |
+| [**MoneyBall LaLiga**](https://github.com/rafaelperez03/TFG_LaLiga) | Football analytics application focused on LaLiga, featuring interactive dashboards, data visualizations, AI-powered insights and machine learning analysis. | React Native, JavaScript, Python |
+| [**MoneyBall LaLiga ETL**](https://github.com/rafaelperez03/TFG_ETL_RafaelPerez) | Python-based ETL for extracting, transforming and processing LaLiga football data, integrating machine learning algorithms to generate analytical insights and support predictive models. | Python, Machine Learning |
 
 ---
 
