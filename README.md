@@ -1,4 +1,4 @@
-# Hi there! I'm [Your Name] 👋
+# Hi there! I'm Rafael Pérez 👋
 
 ### 💻 Computer Science Graduate | Junior Software Developer
 
