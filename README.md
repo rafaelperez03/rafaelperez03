@@ -76,13 +76,8 @@ Here are some of my featured projects:
 I'm always interested in connecting with other developers, sharing knowledge and discovering new opportunities.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/rafael-p%C3%A9rez-garc%C3%ADa-3823263b6/))
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_GITHUB_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)]([YOUR_GITHUB_URL](https://github.com/rafaelperez03))
 
 📧 **Email:** rafapg03@gmail.com
 
 ---
-
-*Always learning, always building.* 🚀
----
-
-*Always learning, always building.* 🚀
